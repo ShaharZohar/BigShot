@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="@string/title_home" />
+
+    <item
+        android:id="@+id/searchFragment"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="@string/title_search" />
+
+    <item
+        android:id="@+id/addEditPropertyFragment"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="@string/title_add_property"
+        android:visible="false" />
+
+    <item
+        android:id="@+id/myPropertiesFragment"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="@string/title_my_properties"
+        android:visible="false" />
+
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="@string/title_profile" />
+</menu>

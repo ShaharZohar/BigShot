@@ -1,0 +1,18 @@
+// Disable JDK image transforms globally
+allprojects {
+    buildscript {
+        gradle.projectsEvaluated {
+            tasks.withType(JavaCompile) {
+                options.compilerArgs << "--patch-module=java.base=/dev/null"
+                options.compilerArgs << "--system=none"
+                options.fork = true
+                options.forkOptions.jvmArgs += [
+                    "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED",
+                    "--add-opens=java.base/java.lang=ALL-UNNAMED",
+                    "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED",
+                    "--add-opens=java.base/java.io=ALL-UNNAMED"
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">RealEstate</string>
+    
+    <!-- Navigation Titles -->
+    <string name="title_home">Home</string>
+    <string name="title_search">Search</string>
+    <string name="title_add_property">Add Property</string>
+    <string name="title_my_properties">My Properties</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_property_details">Property Details</string>
+    <string name="title_agent_profile">Agent Profile</string>
+    <string name="title_login">Login</string>
+    <string name="title_register">Register</string>
+    <string name="title_edit_property">Edit Property</string>
+    
+    <!-- General -->
+    <string name="price_format">$%,.0f</string>
+    <string name="area_format">%d sq ft</string>
+    <string name="bedrooms_format">%d bed</string>
+    <string name="bathrooms_format">%.1f bath</string>
+    
+    <!-- Property Details -->
+    <string name="property_features">Features</string>
+    <string name="property_description">Description</string>
+    <string name="property_location">Location</string>
+    <string name="property_listed_by">Listed by</string>
+    <string name="property_contact_agent">Contact Agent</string>
+    <string name="property_year_built">Year Built: %d</string>
+    <string name="property_lot_size">Lot Size: %.2f acres</string>
+    
+    <!-- Authentication -->
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_phone">Phone</string>
+    <string name="hint_bio">Bio</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="register_as_agent">Register as Agent</string>
+    <string name="logout">Logout</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in">Sign In</string>
+    
+    <!-- Property Form -->
+    <string name="hint_title">Title</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_price">Price</string>
+    <string name="hint_address">Address</string>
+    <string name="hint_city">City</string>
+    <string name="hint_state">State</string>
+    <string name="hint_zip_code">Zip Code</string>
+    <string name="hint_bedrooms">Bedrooms</string>
+    <string name="hint_bathrooms">Bathrooms</string>
+    <string name="hint_square_feet">Square Feet</string>
+    <string name="hint_lot_size">Lot Size (acres)</string>
+    <string name="hint_year_built">Year Built</string>
+    <string name="hint_property_type">Property Type</string>
+    <string name="hint_features">Features (comma separated)</string>
+    <string name="mark_as_featured">Mark as Featured</string>
+    <string name="add_images">Add Images</string>
+    <string name="save_property">Save Property</string>
+    <string name="delete_property">Delete Property</string>
+    
+    <!-- Actions -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="add">Add</string>
+    <string name="search">Search</string>
+    <string name="clear">Clear</string>
+    <string name="filter">Filter</string>
+    <string name="sort">Sort</string>
+    
+    <!-- Error Messages -->
+    <string name="error_login_failed">Login failed. Please check your credentials.</string>
+    <string name="error_registration_failed">Registration failed. Please try again.</string>
+    <string name="error_passwords_do_not_match">Passwords do not match.</string>
+    <string name="error_field_required">This field is required.</string>
+    <string name="error_upload_failed">Failed to upload. Please try again.</string>
+    <string name="error_loading_data">Failed to load data. Please try again.</string>
+    
+    <!-- Success Messages -->
+    <string name="success_property_saved">Property saved successfully.</string>
+    <string name="success_property_deleted">Property deleted successfully.</string>
+    <string name="success_profile_updated">Profile updated successfully.</string>
+    
+    <!-- Placeholders -->
+    <string name="placeholder_price">$350,000</string>
+    <string name="placeholder_address">123 Main St, Anytown, ST 12345</string>
+    <string name="placeholder_property_type">House</string>
+    
+    <!-- Language Menu -->
+    <string name="menu_language">Language</string>
+    <string name="language_english">English</string>
+    <string name="language_hebrew">Hebrew</string>
+</resources>

@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">נדל״ן</string>
+    
+    <!-- Navigation Titles -->
+    <string name="title_home">בית</string>
+    <string name="title_search">חיפוש</string>
+    <string name="title_add_property">הוסף נכס</string>
+    <string name="title_my_properties">הנכסים שלי</string>
+    <string name="title_profile">פרופיל</string>
+    <string name="title_property_details">פרטי נכס</string>
+    <string name="title_agent_profile">פרופיל סוכן</string>
+    <string name="title_login">כניסה</string>
+    <string name="title_register">הרשמה</string>
+    <string name="title_edit_property">עריכת נכס</string>
+    
+    <!-- General -->
+    <string name="price_format">₪%,.0f</string>
+    <string name="area_format">%d מ״ר</string>
+    <string name="bedrooms_format">%d חדרים</string>
+    <string name="bathrooms_format">%.1f חדרי רחצה</string>
+    
+    <!-- Property Details -->
+    <string name="property_features">מאפיינים</string>
+    <string name="property_description">תיאור</string>
+    <string name="property_location">מיקום</string>
+    <string name="property_listed_by">מפורסם על-ידי</string>
+    <string name="property_contact_agent">צור קשר עם הסוכן</string>
+    <string name="property_year_built">שנת בנייה: %d</string>
+    <string name="property_lot_size">שטח מגרש: %.2f דונם</string>
+    
+    <!-- Authentication -->
+    <string name="hint_email">אימייל</string>
+    <string name="hint_password">סיסמה</string>
+    <string name="hint_confirm_password">אימות סיסמה</string>
+    <string name="hint_name">שם מלא</string>
+    <string name="hint_phone">טלפון</string>
+    <string name="hint_bio">ביוגרפיה</string>
+    <string name="login">כניסה</string>
+    <string name="register">הרשמה</string>
+    <string name="register_as_agent">הרשם כסוכן</string>
+    <string name="logout">התנתק</string>
+    <string name="dont_have_account">אין לך חשבון?</string>
+    <string name="already_have_account">כבר יש לך חשבון?</string>
+    <string name="sign_up">הירשם</string>
+    <string name="sign_in">התחבר</string>
+    
+    <!-- Property Form -->
+    <string name="hint_title">כותרת</string>
+    <string name="hint_description">תיאור</string>
+    <string name="hint_price">מחיר</string>
+    <string name="hint_address">כתובת</string>
+    <string name="hint_city">עיר</string>
+    <string name="hint_state">מחוז</string>
+    <string name="hint_zip_code">מיקוד</string>
+    <string name="hint_bedrooms">חדרי שינה</string>
+    <string name="hint_bathrooms">חדרי רחצה</string>
+    <string name="hint_square_feet">מטר רבוע</string>
+    <string name="hint_lot_size">שטח מגרש (בדונם)</string>
+    <string name="hint_year_built">שנת בנייה</string>
+    <string name="hint_property_type">סוג נכס</string>
+    <string name="hint_features">מאפיינים (מופרדים בפסיקים)</string>
+    <string name="mark_as_featured">סמן כמומלץ</string>
+    <string name="add_images">הוסף תמונות</string>
+    <string name="save_property">שמור נכס</string>
+    <string name="delete_property">מחק נכס</string>
+    
+    <!-- Actions -->
+    <string name="save">שמור</string>
+    <string name="cancel">ביטול</string>
+    <string name="edit">ערוך</string>
+    <string name="delete">מחק</string>
+    <string name="add">הוסף</string>
+    <string name="search">חפש</string>
+    <string name="clear">נקה</string>
+    <string name="filter">סנן</string>
+    <string name="sort">מיין</string>
+    
+    <!-- Error Messages -->
+    <string name="error_login_failed">כניסה נכשלה. אנא בדוק את פרטי ההתחברות שלך.</string>
+    <string name="error_registration_failed">ההרשמה נכשלה. אנא נסה שוב.</string>
+    <string name="error_passwords_do_not_match">הסיסמאות אינן תואמות.</string>
+    <string name="error_field_required">שדה זה נדרש.</string>
+    <string name="error_upload_failed">ההעלאה נכשלה. אנא נסה שוב.</string>
+    <string name="error_loading_data">טעינת הנתונים נכשלה. אנא נסה שוב.</string>
+    
+    <!-- Success Messages -->
+    <string name="success_property_saved">הנכס נשמר בהצלחה.</string>
+    <string name="success_property_deleted">הנכס נמחק בהצלחה.</string>
+    <string name="success_profile_updated">הפרופיל עודכן בהצלחה.</string>
+    
+    <!-- Placeholders -->
+    <string name="placeholder_price">₪1,350,000</string>
+    <string name="placeholder_address">רחוב הרצל 123, תל אביב, 6425714</string>
+    <string name="placeholder_property_type">דירה</string>
+    
+    <!-- Language Menu -->
+    <string name="menu_language">שפה</string>
+    <string name="language_english">אנגלית</string>
+    <string name="language_hebrew">עברית</string>
+</resources>
